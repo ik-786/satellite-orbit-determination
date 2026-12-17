@@ -1,0 +1,5273 @@
+{
+"epoch": "2026-03-14T00:00:00Z",
+"theta0_deg": 210.0,
+"stations": {
+"KIRUNA": {
+"lat_deg": 67.86,
+"lon_deg": 20.96,
+"alt_km": 0.4
+},
+"SANTIAGO": {
+"lat_deg": -33.15,
+"lon_deg": -70.67,
+"alt_km": 0.7
+}
+},
+"observations": [
+{
+"t": 2940.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1891.126217001,
+"sigma": 0.02
+},
+{
+"t": 2940.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 161.892286018,
+"sigma": 0.02
+},
+{
+"t": 2940.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 11.603768369,
+"sigma": 0.02
+},
+{
+"t": 2960.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1757.36421352,
+"sigma": 0.02
+},
+{
+"t": 2960.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 161.120267662,
+"sigma": 0.02
+},
+{
+"t": 2960.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 13.754583361,
+"sigma": 0.02
+},
+{
+"t": 2980.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1625.088872534,
+"sigma": 0.02
+},
+{
+"t": 2980.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 160.236266327,
+"sigma": 0.02
+},
+{
+"t": 2980.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 16.189402017,
+"sigma": 0.02
+},
+{
+"t": 3000.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1494.853493991,
+"sigma": 0.02
+},
+{
+"t": 3000.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 159.174559056,
+"sigma": 0.02
+},
+{
+"t": 3000.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 18.890994349,
+"sigma": 0.02
+},
+{
+"t": 3020.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1364.708212494,
+"sigma": 0.02
+},
+{
+"t": 3020.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 157.896211235,
+"sigma": 0.02
+},
+{
+"t": 3020.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 22.048095083,
+"sigma": 0.02
+},
+{
+"t": 3040.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1243.222383679,
+"sigma": 0.02
+},
+{
+"t": 3040.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 156.253667114,
+"sigma": 0.02
+},
+{
+"t": 3040.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 25.606429679,
+"sigma": 0.02
+},
+{
+"t": 3060.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1124.02392358,
+"sigma": 0.02
+},
+{
+"t": 3060.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 154.214051095,
+"sigma": 0.02
+},
+{
+"t": 3060.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 29.871237192,
+"sigma": 0.02
+},
+{
+"t": 3080.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1011.355728113,
+"sigma": 0.02
+},
+{
+"t": 3080.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 151.415331563,
+"sigma": 0.02
+},
+{
+"t": 3080.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 34.806235649,
+"sigma": 0.02
+},
+{
+"t": 3100.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 907.860731117,
+"sigma": 0.02
+},
+{
+"t": 3100.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 147.510698796,
+"sigma": 0.02
+},
+{
+"t": 3100.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 40.770289732,
+"sigma": 0.02
+},
+{
+"t": 3120.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 816.937114697,
+"sigma": 0.02
+},
+{
+"t": 3120.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 141.601863017,
+"sigma": 0.02
+},
+{
+"t": 3120.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 47.710694866,
+"sigma": 0.02
+},
+{
+"t": 3140.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 743.4477412,
+"sigma": 0.02
+},
+{
+"t": 3140.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 131.935075115,
+"sigma": 0.02
+},
+{
+"t": 3140.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 55.495168058,
+"sigma": 0.02
+},
+{
+"t": 3160.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 692.818307154,
+"sigma": 0.02
+},
+{
+"t": 3160.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 114.84998283,
+"sigma": 0.02
+},
+{
+"t": 3160.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 63.133501753,
+"sigma": 0.02
+},
+{
+"t": 3180.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 670.501963137,
+"sigma": 0.02
+},
+{
+"t": 3180.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 85.98350667,
+"sigma": 0.02
+},
+{
+"t": 3180.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 67.593433425,
+"sigma": 0.02
+},
+{
+"t": 3200.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 679.165223201,
+"sigma": 0.02
+},
+{
+"t": 3200.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 53.384813683,
+"sigma": 0.02
+},
+{
+"t": 3200.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 65.578361985,
+"sigma": 0.02
+},
+{
+"t": 3220.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 717.680846481,
+"sigma": 0.02
+},
+{
+"t": 3220.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 31.684878625,
+"sigma": 0.02
+},
+{
+"t": 3220.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 58.744319957,
+"sigma": 0.02
+},
+{
+"t": 3240.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 781.757551216,
+"sigma": 0.02
+},
+{
+"t": 3240.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 19.537802639,
+"sigma": 0.02
+},
+{
+"t": 3240.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 50.751662283,
+"sigma": 0.02
+},
+{
+"t": 3260.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 865.583221772,
+"sigma": 0.02
+},
+{
+"t": 3260.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 12.379398188,
+"sigma": 0.02
+},
+{
+"t": 3260.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 43.333193806,
+"sigma": 0.02
+},
+{
+"t": 3280.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 964.105692706,
+"sigma": 0.02
+},
+{
+"t": 3280.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 7.789146007,
+"sigma": 0.02
+},
+{
+"t": 3280.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 36.904639,
+"sigma": 0.02
+},
+{
+"t": 3300.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1073.219188439,
+"sigma": 0.02
+},
+{
+"t": 3300.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 4.584930413,
+"sigma": 0.02
+},
+{
+"t": 3300.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 31.542766624,
+"sigma": 0.02
+},
+{
+"t": 3320.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1189.934096247,
+"sigma": 0.02
+},
+{
+"t": 3320.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 2.277771629,
+"sigma": 0.02
+},
+{
+"t": 3320.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 26.984867057,
+"sigma": 0.02
+},
+{
+"t": 3340.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1312.220824771,
+"sigma": 0.02
+},
+{
+"t": 3340.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 0.50292014,
+"sigma": 0.02
+},
+{
+"t": 3340.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 23.135481516,
+"sigma": 0.02
+},
+{
+"t": 3360.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1438.569063761,
+"sigma": 0.02
+},
+{
+"t": 3360.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 359.108648354,
+"sigma": 0.02
+},
+{
+"t": 3360.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 19.801878484,
+"sigma": 0.02
+},
+{
+"t": 3380.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1568.019515052,
+"sigma": 0.02
+},
+{
+"t": 3380.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 357.96933692,
+"sigma": 0.02
+},
+{
+"t": 3380.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 16.939413063,
+"sigma": 0.02
+},
+{
+"t": 3400.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1699.763513646,
+"sigma": 0.02
+},
+{
+"t": 3400.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 357.01498118,
+"sigma": 0.02
+},
+{
+"t": 3400.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 14.387018597,
+"sigma": 0.02
+},
+{
+"t": 3420.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1833.247185162,
+"sigma": 0.02
+},
+{
+"t": 3420.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 356.290462497,
+"sigma": 0.02
+},
+{
+"t": 3420.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 12.093446723,
+"sigma": 0.02
+},
+{
+"t": 3440.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1968.115532571,
+"sigma": 0.02
+},
+{
+"t": 3440.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 355.60202724,
+"sigma": 0.02
+},
+{
+"t": 3440.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 9.043077186,
+"sigma": 0.02
+},
+{
+"t": 22760.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1867.643293603,
+"sigma": 0.02
+},
+{
+"t": 22760.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 33.75602166,
+"sigma": 0.02
+},
+{
+"t": 22760.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 11.32979782,
+"sigma": 0.02
+},
+{
+"t": 22780.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1757.787679324,
+"sigma": 0.02
+},
+{
+"t": 22780.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 36.689226766,
+"sigma": 0.02
+},
+{
+"t": 22780.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 13.101191876,
+"sigma": 0.02
+},
+{
+"t": 22800.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1652.884376918,
+"sigma": 0.02
+},
+{
+"t": 22800.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 40.079352028,
+"sigma": 0.02
+},
+{
+"t": 22800.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 14.920071004,
+"sigma": 0.02
+},
+{
+"t": 22820.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1553.975590346,
+"sigma": 0.02
+},
+{
+"t": 22820.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 43.918638547,
+"sigma": 0.02
+},
+{
+"t": 22820.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 16.839984096,
+"sigma": 0.02
+},
+{
+"t": 22840.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1462.357760532,
+"sigma": 0.02
+},
+{
+"t": 22840.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 48.255900725,
+"sigma": 0.02
+},
+{
+"t": 22840.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 18.835677234,
+"sigma": 0.02
+},
+{
+"t": 22860.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1379.499083971,
+"sigma": 0.02
+},
+{
+"t": 22860.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 53.352100567,
+"sigma": 0.02
+},
+{
+"t": 22860.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 20.776753916,
+"sigma": 0.02
+},
+{
+"t": 22880.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1307.128677578,
+"sigma": 0.02
+},
+{
+"t": 22880.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 59.21134055,
+"sigma": 0.02
+},
+{
+"t": 22880.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 22.733432056,
+"sigma": 0.02
+},
+{
+"t": 22900.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1247.092753999,
+"sigma": 0.02
+},
+{
+"t": 22900.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 65.829019166,
+"sigma": 0.02
+},
+{
+"t": 22900.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 24.452130474,
+"sigma": 0.02
+},
+{
+"t": 22920.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1201.318602779,
+"sigma": 0.02
+},
+{
+"t": 22920.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 73.182119069,
+"sigma": 0.02
+},
+{
+"t": 22920.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 25.920638473,
+"sigma": 0.02
+},
+{
+"t": 22940.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1171.473546199,
+"sigma": 0.02
+},
+{
+"t": 22940.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 81.152694174,
+"sigma": 0.02
+},
+{
+"t": 22940.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 26.899449908,
+"sigma": 0.02
+},
+{
+"t": 22960.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1158.834412586,
+"sigma": 0.02
+},
+{
+"t": 22960.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 89.62283825,
+"sigma": 0.02
+},
+{
+"t": 22960.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 27.347751288,
+"sigma": 0.02
+},
+{
+"t": 22980.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1163.969541278,
+"sigma": 0.02
+},
+{
+"t": 22980.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 98.059849929,
+"sigma": 0.02
+},
+{
+"t": 22980.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 27.130053665,
+"sigma": 0.02
+},
+{
+"t": 23000.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1186.664742139,
+"sigma": 0.02
+},
+{
+"t": 23000.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 106.248816324,
+"sigma": 0.02
+},
+{
+"t": 23000.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 26.371779307,
+"sigma": 0.02
+},
+{
+"t": 23020.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1225.881714232,
+"sigma": 0.02
+},
+{
+"t": 23020.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 113.969529697,
+"sigma": 0.02
+},
+{
+"t": 23020.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 25.040016906,
+"sigma": 0.02
+},
+{
+"t": 23040.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1280.146844099,
+"sigma": 0.02
+},
+{
+"t": 23040.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 120.859543837,
+"sigma": 0.02
+},
+{
+"t": 23040.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 23.378124382,
+"sigma": 0.02
+},
+{
+"t": 23060.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1347.595373399,
+"sigma": 0.02
+},
+{
+"t": 23060.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 127.026607164,
+"sigma": 0.02
+},
+{
+"t": 23060.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 21.463058423,
+"sigma": 0.02
+},
+{
+"t": 23080.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1415.398470225,
+"sigma": 0.02
+},
+{
+"t": 23080.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 132.371631064,
+"sigma": 0.02
+},
+{
+"t": 23080.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 19.495459958,
+"sigma": 0.02
+},
+{
+"t": 23100.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1514.597572978,
+"sigma": 0.02
+},
+{
+"t": 23100.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 137.104436651,
+"sigma": 0.02
+},
+{
+"t": 23100.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 17.467959697,
+"sigma": 0.02
+},
+{
+"t": 23120.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1610.770503328,
+"sigma": 0.02
+},
+{
+"t": 23120.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 141.110679585,
+"sigma": 0.02
+},
+{
+"t": 23120.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 15.539514879,
+"sigma": 0.02
+},
+{
+"t": 23140.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1713.43239939,
+"sigma": 0.02
+},
+{
+"t": 23140.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 144.629300743,
+"sigma": 0.02
+},
+{
+"t": 23140.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.982468416,
+"sigma": 0.02
+},
+{
+"t": 23160.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1821.54981962,
+"sigma": 0.02
+},
+{
+"t": 23160.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 147.759147998,
+"sigma": 0.02
+},
+{
+"t": 23160.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 11.826722038,
+"sigma": 0.02
+},
+{
+"t": 23180.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1934.106091989,
+"sigma": 0.02
+},
+{
+"t": 23180.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 150.432156262,
+"sigma": 0.02
+},
+{
+"t": 23180.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.129405499,
+"sigma": 0.02
+},
+{
+"t": 28500.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1872.765123088,
+"sigma": 0.02
+},
+{
+"t": 28500.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 20.93458704,
+"sigma": 0.02
+},
+{
+"t": 28500.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 11.272379462,
+"sigma": 0.02
+},
+{
+"t": 28520.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1736.617321045,
+"sigma": 0.02
+},
+{
+"t": 28520.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 20.9108069,
+"sigma": 0.02
+},
+{
+"t": 28520.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 13.465491718,
+"sigma": 0.02
+},
+{
+"t": 28540.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1601.746441397,
+"sigma": 0.02
+},
+{
+"t": 28540.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 20.815991236,
+"sigma": 0.02
+},
+{
+"t": 28540.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 15.913962145,
+"sigma": 0.02
+},
+{
+"t": 28560.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1468.597229957,
+"sigma": 0.02
+},
+{
+"t": 28560.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 20.690108044,
+"sigma": 0.02
+},
+{
+"t": 28560.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 18.723015986,
+"sigma": 0.02
+},
+{
+"t": 28580.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1337.852171685,
+"sigma": 0.02
+},
+{
+"t": 28580.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 20.505543026,
+"sigma": 0.02
+},
+{
+"t": 28580.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 21.925578972,
+"sigma": 0.02
+},
+{
+"t": 28600.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1210.263775301,
+"sigma": 0.02
+},
+{
+"t": 28600.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 20.24731147,
+"sigma": 0.02
+},
+{
+"t": 28600.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 25.696912257,
+"sigma": 0.02
+},
+{
+"t": 28620.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1087.087397654,
+"sigma": 0.02
+},
+{
+"t": 28620.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 19.877638918,
+"sigma": 0.02
+},
+{
+"t": 28620.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 30.199844441,
+"sigma": 0.02
+},
+{
+"t": 28640.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 970.017498872,
+"sigma": 0.02
+},
+{
+"t": 28640.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 19.420025841,
+"sigma": 0.02
+},
+{
+"t": 28640.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 37.30589524,
+"sigma": 0.02
+},
+{
+"t": 28660.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 861.596370446,
+"sigma": 0.02
+},
+{
+"t": 28660.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 18.576215806,
+"sigma": 0.02
+},
+{
+"t": 28660.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 42.360395898,
+"sigma": 0.02
+},
+{
+"t": 28680.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 765.699386566,
+"sigma": 0.02
+},
+{
+"t": 28680.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 17.315982132,
+"sigma": 0.02
+},
+{
+"t": 28680.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 50.707591687,
+"sigma": 0.02
+},
+{
+"t": 28700.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 687.545908164,
+"sigma": 0.02
+},
+{
+"t": 28700.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 14.61068584,
+"sigma": 0.02
+},
+{
+"t": 28700.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 61.017014846,
+"sigma": 0.02
+},
+{
+"t": 28720.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 633.77550784,
+"sigma": 0.02
+},
+{
+"t": 28720.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 7.523281804,
+"sigma": 0.02
+},
+{
+"t": 28720.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 73.137988293,
+"sigma": 0.02
+},
+{
+"t": 28740.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 610.971469979,
+"sigma": 0.02
+},
+{
+"t": 28740.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 319.289067558,
+"sigma": 0.02
+},
+{
+"t": 28740.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 84.789845346,
+"sigma": 0.02
+},
+{
+"t": 28760.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 652.264893582,
+"sigma": 0.02
+},
+{
+"t": 28760.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 224.766574248,
+"sigma": 0.02
+},
+{
+"t": 28760.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 77.217771716,
+"sigma": 0.02
+},
+{
+"t": 28780.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 666.589265225,
+"sigma": 0.02
+},
+{
+"t": 28780.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 213.649470349,
+"sigma": 0.02
+},
+{
+"t": 28780.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 64.588236568,
+"sigma": 0.02
+},
+{
+"t": 28800.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 737.353528648,
+"sigma": 0.02
+},
+{
+"t": 28800.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 210.225421375,
+"sigma": 0.02
+},
+{
+"t": 28800.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 53.692059034,
+"sigma": 0.02
+},
+{
+"t": 28820.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 828.060221758,
+"sigma": 0.02
+},
+{
+"t": 28820.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 208.561074837,
+"sigma": 0.02
+},
+{
+"t": 28820.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 44.756431573,
+"sigma": 0.02
+},
+{
+"t": 28840.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 932.827617751,
+"sigma": 0.02
+},
+{
+"t": 28840.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 207.62229643,
+"sigma": 0.02
+},
+{
+"t": 28840.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 37.551142648,
+"sigma": 0.02
+},
+{
+"t": 28860.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1047.396731825,
+"sigma": 0.02
+},
+{
+"t": 28860.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 207.043288756,
+"sigma": 0.02
+},
+{
+"t": 28860.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 31.682955836,
+"sigma": 0.02
+},
+{
+"t": 28880.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1168.854443673,
+"sigma": 0.02
+},
+{
+"t": 28880.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 206.643519065,
+"sigma": 0.02
+},
+{
+"t": 28880.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 26.891644193,
+"sigma": 0.02
+},
+{
+"t": 28900.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1295.180441963,
+"sigma": 0.02
+},
+{
+"t": 28900.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 206.370744649,
+"sigma": 0.02
+},
+{
+"t": 28900.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 22.885343676,
+"sigma": 0.02
+},
+{
+"t": 28920.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1425.080449085,
+"sigma": 0.02
+},
+{
+"t": 28920.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 206.183918667,
+"sigma": 0.02
+},
+{
+"t": 28920.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 19.504784848,
+"sigma": 0.02
+},
+{
+"t": 28940.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1557.60004044,
+"sigma": 0.02
+},
+{
+"t": 28940.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 206.018946152,
+"sigma": 0.02
+},
+{
+"t": 28940.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 16.622746493,
+"sigma": 0.02
+},
+{
+"t": 28960.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1692.039059921,
+"sigma": 0.02
+},
+{
+"t": 28960.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 205.962081851,
+"sigma": 0.02
+},
+{
+"t": 28960.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 13.44046528,
+"sigma": 0.02
+},
+{
+"t": 28980.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1827.969121458,
+"sigma": 0.02
+},
+{
+"t": 28980.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 205.851614014,
+"sigma": 0.02
+},
+{
+"t": 28980.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 11.755704214,
+"sigma": 0.02
+},
+{
+"t": 34260.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1903.301119672,
+"sigma": 0.02
+},
+{
+"t": 34260.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 15.432095337,
+"sigma": 0.02
+},
+{
+"t": 34260.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.842479566,
+"sigma": 0.02
+},
+{
+"t": 34280.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1786.736063265,
+"sigma": 0.02
+},
+{
+"t": 34280.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 12.270440285,
+"sigma": 0.02
+},
+{
+"t": 34280.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.626622223,
+"sigma": 0.02
+},
+{
+"t": 34300.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1674.611659418,
+"sigma": 0.02
+},
+{
+"t": 34300.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 9.305050261,
+"sigma": 0.02
+},
+{
+"t": 34300.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 14.540206049,
+"sigma": 0.02
+},
+{
+"t": 34320.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1567.865916627,
+"sigma": 0.02
+},
+{
+"t": 34320.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 5.885409592,
+"sigma": 0.02
+},
+{
+"t": 34320.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 16.631033691,
+"sigma": 0.02
+},
+{
+"t": 34340.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1467.773148682,
+"sigma": 0.02
+},
+{
+"t": 34340.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 1.934871962,
+"sigma": 0.02
+},
+{
+"t": 34340.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 17.666568251,
+"sigma": 0.02
+},
+{
+"t": 34360.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1375.943956056,
+"sigma": 0.02
+},
+{
+"t": 34360.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 357.214358076,
+"sigma": 0.02
+},
+{
+"t": 34360.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 20.941386018,
+"sigma": 0.02
+},
+{
+"t": 34380.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1293.963989105,
+"sigma": 0.02
+},
+{
+"t": 34380.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 351.775144706,
+"sigma": 0.02
+},
+{
+"t": 34380.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 23.164227877,
+"sigma": 0.02
+},
+{
+"t": 34400.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1224.08146531,
+"sigma": 0.02
+},
+{
+"t": 34400.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 345.36851411,
+"sigma": 0.02
+},
+{
+"t": 34400.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 25.234005855,
+"sigma": 0.02
+},
+{
+"t": 34420.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1168.320456998,
+"sigma": 0.02
+},
+{
+"t": 34420.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 338.044979476,
+"sigma": 0.02
+},
+{
+"t": 34420.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 27.150449714,
+"sigma": 0.02
+},
+{
+"t": 34440.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1128.944049791,
+"sigma": 0.02
+},
+{
+"t": 34440.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 329.909055549,
+"sigma": 0.02
+},
+{
+"t": 34440.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 28.544871873,
+"sigma": 0.02
+},
+{
+"t": 34460.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1107.658263964,
+"sigma": 0.02
+},
+{
+"t": 34460.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 321.085977051,
+"sigma": 0.02
+},
+{
+"t": 34460.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 29.348440205,
+"sigma": 0.02
+},
+{
+"t": 34480.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1105.57568684,
+"sigma": 0.02
+},
+{
+"t": 34480.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 311.957681131,
+"sigma": 0.02
+},
+{
+"t": 34480.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 29.415892612,
+"sigma": 0.02
+},
+{
+"t": 34500.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1122.687995217,
+"sigma": 0.02
+},
+{
+"t": 34500.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 303.117687099,
+"sigma": 0.02
+},
+{
+"t": 34500.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 28.731033947,
+"sigma": 0.02
+},
+{
+"t": 34520.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1158.254802672,
+"sigma": 0.02
+},
+{
+"t": 34520.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 294.782425238,
+"sigma": 0.02
+},
+{
+"t": 34520.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 27.396629549,
+"sigma": 0.02
+},
+{
+"t": 34540.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1210.590590364,
+"sigma": 0.02
+},
+{
+"t": 34540.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 287.264945612,
+"sigma": 0.02
+},
+{
+"t": 34540.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 25.605065002,
+"sigma": 0.02
+},
+{
+"t": 34560.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1277.591322931,
+"sigma": 0.02
+},
+{
+"t": 34560.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 280.684402598,
+"sigma": 0.02
+},
+{
+"t": 34560.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 23.486574766,
+"sigma": 0.02
+},
+{
+"t": 34580.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1357.069442711,
+"sigma": 0.02
+},
+{
+"t": 34580.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 275.042822554,
+"sigma": 0.02
+},
+{
+"t": 34580.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 21.295950785,
+"sigma": 0.02
+},
+{
+"t": 34600.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1446.978050114,
+"sigma": 0.02
+},
+{
+"t": 34600.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 270.218849922,
+"sigma": 0.02
+},
+{
+"t": 34600.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 19.141024587,
+"sigma": 0.02
+},
+{
+"t": 34620.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1545.379392575,
+"sigma": 0.02
+},
+{
+"t": 34620.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 266.114095931,
+"sigma": 0.02
+},
+{
+"t": 34620.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 16.952446581,
+"sigma": 0.02
+},
+{
+"t": 34640.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1650.74747119,
+"sigma": 0.02
+},
+{
+"t": 34640.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 262.56747389,
+"sigma": 0.02
+},
+{
+"t": 34640.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 14.852804445,
+"sigma": 0.02
+},
+{
+"t": 34660.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1761.808913939,
+"sigma": 0.02
+},
+{
+"t": 34660.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 259.575733768,
+"sigma": 0.02
+},
+{
+"t": 34660.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.906059013,
+"sigma": 0.02
+},
+{
+"t": 34680.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1877.512878229,
+"sigma": 0.02
+},
+{
+"t": 34680.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 256.931813167,
+"sigma": 0.02
+},
+{
+"t": 34680.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 11.033148728,
+"sigma": 0.02
+},
+{
+"t": 40020.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1918.035363166,
+"sigma": 0.02
+},
+{
+"t": 40020.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 13.290700373,
+"sigma": 0.02
+},
+{
+"t": 40020.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.627069483,
+"sigma": 0.02
+},
+{
+"t": 40040.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1843.513760862,
+"sigma": 0.02
+},
+{
+"t": 40040.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 9.346546829,
+"sigma": 0.02
+},
+{
+"t": 40040.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 11.760572008,
+"sigma": 0.02
+},
+{
+"t": 40060.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1777.753441761,
+"sigma": 0.02
+},
+{
+"t": 40060.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 4.984459687,
+"sigma": 0.02
+},
+{
+"t": 40060.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.830104612,
+"sigma": 0.02
+},
+{
+"t": 40080.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1721.925920162,
+"sigma": 0.02
+},
+{
+"t": 40080.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 0.278640852,
+"sigma": 0.02
+},
+{
+"t": 40080.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 13.723303127,
+"sigma": 0.02
+},
+{
+"t": 40100.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1676.941466877,
+"sigma": 0.02
+},
+{
+"t": 40100.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 355.355976897,
+"sigma": 0.02
+},
+{
+"t": 40100.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 14.517266974,
+"sigma": 0.02
+},
+{
+"t": 40120.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1643.692521436,
+"sigma": 0.02
+},
+{
+"t": 40120.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 349.986858435,
+"sigma": 0.02
+},
+{
+"t": 40120.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 15.135486932,
+"sigma": 0.02
+},
+{
+"t": 40140.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1622.906329639,
+"sigma": 0.02
+},
+{
+"t": 40140.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 344.538614978,
+"sigma": 0.02
+},
+{
+"t": 40140.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 15.527770206,
+"sigma": 0.02
+},
+{
+"t": 40160.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1615.183015394,
+"sigma": 0.02
+},
+{
+"t": 40160.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 338.934342982,
+"sigma": 0.02
+},
+{
+"t": 40160.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 15.65801802,
+"sigma": 0.02
+},
+{
+"t": 40180.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1620.622952982,
+"sigma": 0.02
+},
+{
+"t": 40180.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 333.322663024,
+"sigma": 0.02
+},
+{
+"t": 40180.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 15.556800714,
+"sigma": 0.02
+},
+{
+"t": 40200.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1639.179760777,
+"sigma": 0.02
+},
+{
+"t": 40200.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 327.798100355,
+"sigma": 0.02
+},
+{
+"t": 40200.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 15.189109425,
+"sigma": 0.02
+},
+{
+"t": 40220.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1670.342956849,
+"sigma": 0.02
+},
+{
+"t": 40220.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 322.474828426,
+"sigma": 0.02
+},
+{
+"t": 40220.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 14.584322886,
+"sigma": 0.02
+},
+{
+"t": 40240.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1713.370667628,
+"sigma": 0.02
+},
+{
+"t": 40240.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 317.386553451,
+"sigma": 0.02
+},
+{
+"t": 40240.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 13.873005723,
+"sigma": 0.02
+},
+{
+"t": 40260.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1767.441664159,
+"sigma": 0.02
+},
+{
+"t": 40260.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 312.701763379,
+"sigma": 0.02
+},
+{
+"t": 40260.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.949870993,
+"sigma": 0.02
+},
+{
+"t": 40280.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1831.513418755,
+"sigma": 0.02
+},
+{
+"t": 40280.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 308.300828425,
+"sigma": 0.02
+},
+{
+"t": 40280.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 11.858217496,
+"sigma": 0.02
+},
+{
+"t": 40300.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1904.608493819,
+"sigma": 0.02
+},
+{
+"t": 40300.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 304.298526521,
+"sigma": 0.02
+},
+{
+"t": 40300.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.766648114,
+"sigma": 0.02
+},
+{
+"t": 41840.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1935.821312391,
+"sigma": 0.02
+},
+{
+"t": 41840.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 50.440074502,
+"sigma": 0.02
+},
+{
+"t": 41840.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 10.243027525,
+"sigma": 0.02
+},
+{
+"t": 41860.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1822.209220717,
+"sigma": 0.02
+},
+{
+"t": 41860.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 53.038391724,
+"sigma": 0.02
+},
+{
+"t": 41860.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 11.988048053,
+"sigma": 0.02
+},
+{
+"t": 41880.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1713.115466301,
+"sigma": 0.02
+},
+{
+"t": 41880.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 56.088703568,
+"sigma": 0.02
+},
+{
+"t": 41880.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 13.829775378,
+"sigma": 0.02
+},
+{
+"t": 41900.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1609.624724793,
+"sigma": 0.02
+},
+{
+"t": 41900.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 59.566142126,
+"sigma": 0.02
+},
+{
+"t": 41900.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 15.760703277,
+"sigma": 0.02
+},
+{
+"t": 41920.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1512.894013724,
+"sigma": 0.02
+},
+{
+"t": 41920.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 63.568429025,
+"sigma": 0.02
+},
+{
+"t": 41920.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 17.795416738,
+"sigma": 0.02
+},
+{
+"t": 41940.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1424.444351009,
+"sigma": 0.02
+},
+{
+"t": 41940.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 68.235464014,
+"sigma": 0.02
+},
+{
+"t": 41940.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 19.828243231,
+"sigma": 0.02
+},
+{
+"t": 41960.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1345.793595467,
+"sigma": 0.02
+},
+{
+"t": 41960.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 73.588215756,
+"sigma": 0.02
+},
+{
+"t": 41960.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 21.812327909,
+"sigma": 0.02
+},
+{
+"t": 41980.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1278.91792205,
+"sigma": 0.02
+},
+{
+"t": 41980.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 79.805812388,
+"sigma": 0.02
+},
+{
+"t": 41980.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 23.76179516,
+"sigma": 0.02
+},
+{
+"t": 42000.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1225.686815835,
+"sigma": 0.02
+},
+{
+"t": 42000.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 86.692521747,
+"sigma": 0.02
+},
+{
+"t": 42000.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 25.437660455,
+"sigma": 0.02
+},
+{
+"t": 42020.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1188.089598673,
+"sigma": 0.02
+},
+{
+"t": 42020.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 94.444538637,
+"sigma": 0.02
+},
+{
+"t": 42020.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 26.707916897,
+"sigma": 0.02
+},
+{
+"t": 42040.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1167.548653799,
+"sigma": 0.02
+},
+{
+"t": 42040.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 102.65488872,
+"sigma": 0.02
+},
+{
+"t": 42040.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 27.444896872,
+"sigma": 0.02
+},
+{
+"t": 42060.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1165.006111798,
+"sigma": 0.02
+},
+{
+"t": 42060.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 111.136547781,
+"sigma": 0.02
+},
+{
+"t": 42060.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 27.599062001,
+"sigma": 0.02
+},
+{
+"t": 42080.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1180.651989012,
+"sigma": 0.02
+},
+{
+"t": 42080.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 119.467180088,
+"sigma": 0.02
+},
+{
+"t": 42080.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 27.093611267,
+"sigma": 0.02
+},
+{
+"t": 42100.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1213.648248575,
+"sigma": 0.02
+},
+{
+"t": 42100.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 127.335130602,
+"sigma": 0.02
+},
+{
+"t": 42100.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 25.203005306,
+"sigma": 0.02
+},
+{
+"t": 42120.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1262.692805934,
+"sigma": 0.02
+},
+{
+"t": 42120.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 134.512336353,
+"sigma": 0.02
+},
+{
+"t": 42120.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 24.501768034,
+"sigma": 0.02
+},
+{
+"t": 42140.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1325.96800302,
+"sigma": 0.02
+},
+{
+"t": 42140.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 140.948928278,
+"sigma": 0.02
+},
+{
+"t": 42140.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 22.663206684,
+"sigma": 0.02
+},
+{
+"t": 42160.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1401.592763937,
+"sigma": 0.02
+},
+{
+"t": 42160.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 146.559858092,
+"sigma": 0.02
+},
+{
+"t": 42160.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 20.685339109,
+"sigma": 0.02
+},
+{
+"t": 42180.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1487.513240217,
+"sigma": 0.02
+},
+{
+"t": 42180.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 151.402713391,
+"sigma": 0.02
+},
+{
+"t": 42180.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 18.709279227,
+"sigma": 0.02
+},
+{
+"t": 42200.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1582.115070553,
+"sigma": 0.02
+},
+{
+"t": 42200.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 155.608549176,
+"sigma": 0.02
+},
+{
+"t": 42200.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 16.713607009,
+"sigma": 0.02
+},
+{
+"t": 42220.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1683.879983498,
+"sigma": 0.02
+},
+{
+"t": 42220.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 159.241732307,
+"sigma": 0.02
+},
+{
+"t": 42220.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 14.776903808,
+"sigma": 0.02
+},
+{
+"t": 42240.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1791.518530361,
+"sigma": 0.02
+},
+{
+"t": 42240.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 162.410125203,
+"sigma": 0.02
+},
+{
+"t": 42240.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 12.922819656,
+"sigma": 0.02
+},
+{
+"t": 42260.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1903.988151494,
+"sigma": 0.02
+},
+{
+"t": 42260.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 165.080175314,
+"sigma": 0.02
+},
+{
+"t": 42260.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 11.204331852,
+"sigma": 0.02
+},
+{
+"t": 45720.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1953.505836106,
+"sigma": 0.02
+},
+{
+"t": 45720.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 27.592994183,
+"sigma": 0.02
+},
+{
+"t": 45720.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.158319849,
+"sigma": 0.02
+},
+{
+"t": 45740.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1898.653756353,
+"sigma": 0.02
+},
+{
+"t": 45740.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 23.351751943,
+"sigma": 0.02
+},
+{
+"t": 45740.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.950324262,
+"sigma": 0.02
+},
+{
+"t": 45760.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1853.561321895,
+"sigma": 0.02
+},
+{
+"t": 45760.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 18.84699042,
+"sigma": 0.02
+},
+{
+"t": 45760.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 11.655610188,
+"sigma": 0.02
+},
+{
+"t": 45780.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1819.152516431,
+"sigma": 0.02
+},
+{
+"t": 45780.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 14.120070529,
+"sigma": 0.02
+},
+{
+"t": 45780.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.156313794,
+"sigma": 0.02
+},
+{
+"t": 45800.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1795.920435673,
+"sigma": 0.02
+},
+{
+"t": 45800.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 9.276458756,
+"sigma": 0.02
+},
+{
+"t": 45800.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.481772538,
+"sigma": 0.02
+},
+{
+"t": 45820.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1784.284998279,
+"sigma": 0.02
+},
+{
+"t": 45820.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 4.280380254,
+"sigma": 0.02
+},
+{
+"t": 45820.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.70464454,
+"sigma": 0.02
+},
+{
+"t": 45840.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1784.580550183,
+"sigma": 0.02
+},
+{
+"t": 45840.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 359.273984329,
+"sigma": 0.02
+},
+{
+"t": 45840.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.681469273,
+"sigma": 0.02
+},
+{
+"t": 45860.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1796.795922205,
+"sigma": 0.02
+},
+{
+"t": 45860.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 354.277454514,
+"sigma": 0.02
+},
+{
+"t": 45860.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.505514464,
+"sigma": 0.02
+},
+{
+"t": 45880.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1820.627373199,
+"sigma": 0.02
+},
+{
+"t": 45880.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 349.379083856,
+"sigma": 0.02
+},
+{
+"t": 45880.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.135383713,
+"sigma": 0.02
+},
+{
+"t": 45900.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1855.680632857,
+"sigma": 0.02
+},
+{
+"t": 45900.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 344.675660909,
+"sigma": 0.02
+},
+{
+"t": 45900.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 11.547189668,
+"sigma": 0.02
+},
+{
+"t": 45920.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1901.243398107,
+"sigma": 0.02
+},
+{
+"t": 45920.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 340.229515515,
+"sigma": 0.02
+},
+{
+"t": 45920.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.858450935,
+"sigma": 0.02
+},
+{
+"t": 45940.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1956.566036432,
+"sigma": 0.02
+},
+{
+"t": 45940.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 335.99333804,
+"sigma": 0.02
+},
+{
+"t": 45940.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.042843896,
+"sigma": 0.02
+},
+{
+"t": 47620.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1934.126404181,
+"sigma": 0.02
+},
+{
+"t": 47620.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 320.454059741,
+"sigma": 0.02
+},
+{
+"t": 47620.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 10.237973177,
+"sigma": 0.02
+},
+{
+"t": 47640.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1843.185849553,
+"sigma": 0.02
+},
+{
+"t": 47640.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 316.900153666,
+"sigma": 0.02
+},
+{
+"t": 47640.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 11.642232219,
+"sigma": 0.02
+},
+{
+"t": 47660.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1759.088007324,
+"sigma": 0.02
+},
+{
+"t": 47660.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 313.056610248,
+"sigma": 0.02
+},
+{
+"t": 47660.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 12.95945877,
+"sigma": 0.02
+},
+{
+"t": 47680.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1682.987337475,
+"sigma": 0.02
+},
+{
+"t": 47680.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 308.718586552,
+"sigma": 0.02
+},
+{
+"t": 47680.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 14.341745595,
+"sigma": 0.02
+},
+{
+"t": 47700.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1615.973020631,
+"sigma": 0.02
+},
+{
+"t": 47700.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 303.927082032,
+"sigma": 0.02
+},
+{
+"t": 47700.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 15.617073819,
+"sigma": 0.02
+},
+{
+"t": 47720.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1559.292839025,
+"sigma": 0.02
+},
+{
+"t": 47720.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 298.730197171,
+"sigma": 0.02
+},
+{
+"t": 47720.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 16.797334569,
+"sigma": 0.02
+},
+{
+"t": 47740.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1514.051744785,
+"sigma": 0.02
+},
+{
+"t": 47740.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 293.148583561,
+"sigma": 0.02
+},
+{
+"t": 47740.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 17.788005648,
+"sigma": 0.02
+},
+{
+"t": 47760.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1481.414379642,
+"sigma": 0.02
+},
+{
+"t": 47760.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 287.158845947,
+"sigma": 0.02
+},
+{
+"t": 47760.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 18.478647067,
+"sigma": 0.02
+},
+{
+"t": 47780.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1462.113617639,
+"sigma": 0.02
+},
+{
+"t": 47780.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 280.987848878,
+"sigma": 0.02
+},
+{
+"t": 47780.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 18.949494359,
+"sigma": 0.02
+},
+{
+"t": 47800.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1456.774009256,
+"sigma": 0.02
+},
+{
+"t": 47800.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 274.642972955,
+"sigma": 0.02
+},
+{
+"t": 47800.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 19.114119474,
+"sigma": 0.02
+},
+{
+"t": 47820.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1465.532214258,
+"sigma": 0.02
+},
+{
+"t": 47820.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 268.288257932,
+"sigma": 0.02
+},
+{
+"t": 47820.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 18.925096679,
+"sigma": 0.02
+},
+{
+"t": 47840.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1488.010388078,
+"sigma": 0.02
+},
+{
+"t": 47840.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 262.122132825,
+"sigma": 0.02
+},
+{
+"t": 47840.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 18.48056217,
+"sigma": 0.02
+},
+{
+"t": 47860.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1523.727100096,
+"sigma": 0.02
+},
+{
+"t": 47860.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 256.25886905,
+"sigma": 0.02
+},
+{
+"t": 47860.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 17.715746174,
+"sigma": 0.02
+},
+{
+"t": 47880.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1571.707846067,
+"sigma": 0.02
+},
+{
+"t": 47880.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 250.766085709,
+"sigma": 0.02
+},
+{
+"t": 47880.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 16.748376088,
+"sigma": 0.02
+},
+{
+"t": 47900.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1630.813964889,
+"sigma": 0.02
+},
+{
+"t": 47900.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 245.638481569,
+"sigma": 0.02
+},
+{
+"t": 47900.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 15.620273417,
+"sigma": 0.02
+},
+{
+"t": 47920.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1699.792590361,
+"sigma": 0.02
+},
+{
+"t": 47920.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 240.966076763,
+"sigma": 0.02
+},
+{
+"t": 47920.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 14.340332201,
+"sigma": 0.02
+},
+{
+"t": 47940.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1777.589778571,
+"sigma": 0.02
+},
+{
+"t": 47940.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 236.735124238,
+"sigma": 0.02
+},
+{
+"t": 47940.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 13.036840751,
+"sigma": 0.02
+},
+{
+"t": 47960.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1862.967979625,
+"sigma": 0.02
+},
+{
+"t": 47960.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 232.891660597,
+"sigma": 0.02
+},
+{
+"t": 47960.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 11.729710492,
+"sigma": 0.02
+},
+{
+"t": 47980.0,
+"station": "SANTIAGO",
+"type": "range",
+"value": 1954.857941569,
+"sigma": 0.02
+},
+{
+"t": 47980.0,
+"station": "SANTIAGO",
+"type": "az",
+"value": 229.426513706,
+"sigma": 0.02
+},
+{
+"t": 47980.0,
+"station": "SANTIAGO",
+"type": "el",
+"value": 10.316393702,
+"sigma": 0.02
+},
+{
+"t": 51340.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1939.386480773,
+"sigma": 0.02
+},
+{
+"t": 51340.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 64.584232758,
+"sigma": 0.02
+},
+{
+"t": 51340.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.346675623,
+"sigma": 0.02
+},
+{
+"t": 51360.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1855.756187253,
+"sigma": 0.02
+},
+{
+"t": 51360.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 60.902776245,
+"sigma": 0.02
+},
+{
+"t": 51360.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 11.561269829,
+"sigma": 0.02
+},
+{
+"t": 51380.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1780.158389445,
+"sigma": 0.02
+},
+{
+"t": 51380.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 56.774938421,
+"sigma": 0.02
+},
+{
+"t": 51380.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.833694785,
+"sigma": 0.02
+},
+{
+"t": 51400.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1713.525309378,
+"sigma": 0.02
+},
+{
+"t": 51400.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 52.267934922,
+"sigma": 0.02
+},
+{
+"t": 51400.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 13.938577571,
+"sigma": 0.02
+},
+{
+"t": 51420.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1657.102288323,
+"sigma": 0.02
+},
+{
+"t": 51420.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 47.443247279,
+"sigma": 0.02
+},
+{
+"t": 51420.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 14.932190422,
+"sigma": 0.02
+},
+{
+"t": 51440.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1611.925053293,
+"sigma": 0.02
+},
+{
+"t": 51440.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 42.209748237,
+"sigma": 0.02
+},
+{
+"t": 51440.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 15.80097227,
+"sigma": 0.02
+},
+{
+"t": 51460.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1578.990080174,
+"sigma": 0.02
+},
+{
+"t": 51460.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 36.701322216,
+"sigma": 0.02
+},
+{
+"t": 51460.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 16.446358085,
+"sigma": 0.02
+},
+{
+"t": 51480.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1559.10174468,
+"sigma": 0.02
+},
+{
+"t": 51480.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 30.929912733,
+"sigma": 0.02
+},
+{
+"t": 51480.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 16.853888094,
+"sigma": 0.02
+},
+{
+"t": 51500.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1552.744378694,
+"sigma": 0.02
+},
+{
+"t": 51500.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 25.04509604,
+"sigma": 0.02
+},
+{
+"t": 51500.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 16.991123758,
+"sigma": 0.02
+},
+{
+"t": 51520.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1560.124166135,
+"sigma": 0.02
+},
+{
+"t": 51520.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 19.162371999,
+"sigma": 0.02
+},
+{
+"t": 51520.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 15.78805974,
+"sigma": 0.02
+},
+{
+"t": 51540.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1581.061807664,
+"sigma": 0.02
+},
+{
+"t": 51540.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 13.450184331,
+"sigma": 0.02
+},
+{
+"t": 51540.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 16.38971945,
+"sigma": 0.02
+},
+{
+"t": 51560.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1614.947449884,
+"sigma": 0.02
+},
+{
+"t": 51560.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 7.985156049,
+"sigma": 0.02
+},
+{
+"t": 51560.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 15.738144345,
+"sigma": 0.02
+},
+{
+"t": 51580.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1661.082036242,
+"sigma": 0.02
+},
+{
+"t": 51580.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 2.718060819,
+"sigma": 0.02
+},
+{
+"t": 51580.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 14.86537572,
+"sigma": 0.02
+},
+{
+"t": 51600.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1718.342354982,
+"sigma": 0.02
+},
+{
+"t": 51600.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 357.859388224,
+"sigma": 0.02
+},
+{
+"t": 51600.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 13.807939398,
+"sigma": 0.02
+},
+{
+"t": 51620.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1785.698479071,
+"sigma": 0.02
+},
+{
+"t": 51620.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 353.433713602,
+"sigma": 0.02
+},
+{
+"t": 51620.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.738560252,
+"sigma": 0.02
+},
+{
+"t": 51640.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1862.079027575,
+"sigma": 0.02
+},
+{
+"t": 51640.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 349.392194054,
+"sigma": 0.02
+},
+{
+"t": 51640.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 11.466742316,
+"sigma": 0.02
+},
+{
+"t": 51660.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1946.221486806,
+"sigma": 0.02
+},
+{
+"t": 51660.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 345.675381794,
+"sigma": 0.02
+},
+{
+"t": 51660.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.232182899,
+"sigma": 0.02
+},
+{
+"t": 56980.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1857.68491385,
+"sigma": 0.02
+},
+{
+"t": 56980.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 110.827925047,
+"sigma": 0.02
+},
+{
+"t": 56980.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 11.560078014,
+"sigma": 0.02
+},
+{
+"t": 57000.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1737.133956828,
+"sigma": 0.02
+},
+{
+"t": 57000.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 108.497121407,
+"sigma": 0.02
+},
+{
+"t": 57000.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 13.527356416,
+"sigma": 0.02
+},
+{
+"t": 57020.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1620.528223206,
+"sigma": 0.02
+},
+{
+"t": 57020.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 105.787509935,
+"sigma": 0.02
+},
+{
+"t": 57020.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 15.597121905,
+"sigma": 0.02
+},
+{
+"t": 57040.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1508.86478599,
+"sigma": 0.02
+},
+{
+"t": 57040.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 102.630088094,
+"sigma": 0.02
+},
+{
+"t": 57040.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 17.900963478,
+"sigma": 0.02
+},
+{
+"t": 57060.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1403.339811704,
+"sigma": 0.02
+},
+{
+"t": 57060.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 98.834424666,
+"sigma": 0.02
+},
+{
+"t": 57060.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 20.33922897,
+"sigma": 0.02
+},
+{
+"t": 57080.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1305.514861617,
+"sigma": 0.02
+},
+{
+"t": 57080.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 94.291256051,
+"sigma": 0.02
+},
+{
+"t": 57080.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 22.933041862,
+"sigma": 0.02
+},
+{
+"t": 57100.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1217.339830875,
+"sigma": 0.02
+},
+{
+"t": 57100.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 88.795768022,
+"sigma": 0.02
+},
+{
+"t": 57100.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 25.607827915,
+"sigma": 0.02
+},
+{
+"t": 57120.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1141.072575592,
+"sigma": 0.02
+},
+{
+"t": 57120.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 82.228147453,
+"sigma": 0.02
+},
+{
+"t": 57120.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 28.224572548,
+"sigma": 0.02
+},
+{
+"t": 57140.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1079.330070767,
+"sigma": 0.02
+},
+{
+"t": 57140.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 74.404845664,
+"sigma": 0.02
+},
+{
+"t": 57140.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 30.671332524,
+"sigma": 0.02
+},
+{
+"t": 57160.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1034.684386794,
+"sigma": 0.02
+},
+{
+"t": 57160.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 65.409644465,
+"sigma": 0.02
+},
+{
+"t": 57160.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 32.628315182,
+"sigma": 0.02
+},
+{
+"t": 57180.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1009.470356102,
+"sigma": 0.02
+},
+{
+"t": 57180.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 55.362914785,
+"sigma": 0.02
+},
+{
+"t": 57180.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 33.871855358,
+"sigma": 0.02
+},
+{
+"t": 57200.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1005.147199741,
+"sigma": 0.02
+},
+{
+"t": 57200.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 44.917756852,
+"sigma": 0.02
+},
+{
+"t": 57200.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 34.064086209,
+"sigma": 0.02
+},
+{
+"t": 57220.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1021.962334257,
+"sigma": 0.02
+},
+{
+"t": 57220.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 34.653381916,
+"sigma": 0.02
+},
+{
+"t": 57220.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 33.261561389,
+"sigma": 0.02
+},
+{
+"t": 57240.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1058.957533335,
+"sigma": 0.02
+},
+{
+"t": 57240.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 25.172159437,
+"sigma": 0.02
+},
+{
+"t": 57240.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 31.581697021,
+"sigma": 0.02
+},
+{
+"t": 57260.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1114.052822708,
+"sigma": 0.02
+},
+{
+"t": 57260.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 16.906976428,
+"sigma": 0.02
+},
+{
+"t": 57260.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 29.249358663,
+"sigma": 0.02
+},
+{
+"t": 57280.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1184.75043989,
+"sigma": 0.02
+},
+{
+"t": 57280.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 9.806436818,
+"sigma": 0.02
+},
+{
+"t": 57280.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 26.698031303,
+"sigma": 0.02
+},
+{
+"t": 57300.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1268.392205236,
+"sigma": 0.02
+},
+{
+"t": 57300.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 3.906119128,
+"sigma": 0.02
+},
+{
+"t": 57300.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 23.983435408,
+"sigma": 0.02
+},
+{
+"t": 57320.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1362.552877861,
+"sigma": 0.02
+},
+{
+"t": 57320.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 359.011677867,
+"sigma": 0.02
+},
+{
+"t": 57320.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 21.398262205,
+"sigma": 0.02
+},
+{
+"t": 57340.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1465.175342711,
+"sigma": 0.02
+},
+{
+"t": 57340.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 354.938448285,
+"sigma": 0.02
+},
+{
+"t": 57340.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 18.861260599,
+"sigma": 0.02
+},
+{
+"t": 57360.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1574.548895888,
+"sigma": 0.02
+},
+{
+"t": 57360.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 351.499941774,
+"sigma": 0.02
+},
+{
+"t": 57360.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 16.570095381,
+"sigma": 0.02
+},
+{
+"t": 57380.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1689.372267587,
+"sigma": 0.02
+},
+{
+"t": 57380.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 348.666449878,
+"sigma": 0.02
+},
+{
+"t": 57380.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 14.357652065,
+"sigma": 0.02
+},
+{
+"t": 57400.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1808.493137423,
+"sigma": 0.02
+},
+{
+"t": 57400.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 346.175187197,
+"sigma": 0.02
+},
+{
+"t": 57400.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.319422567,
+"sigma": 0.02
+},
+{
+"t": 57420.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1931.057073903,
+"sigma": 0.02
+},
+{
+"t": 57420.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 344.055880638,
+"sigma": 0.02
+},
+{
+"t": 57420.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.439508931,
+"sigma": 0.02
+},
+{
+"t": 62680.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1901.019790966,
+"sigma": 0.02
+},
+{
+"t": 62680.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 162.713473301,
+"sigma": 0.02
+},
+{
+"t": 62680.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.533191984,
+"sigma": 0.02
+},
+{
+"t": 62700.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1785.634477134,
+"sigma": 0.02
+},
+{
+"t": 62700.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 163.042566333,
+"sigma": 0.02
+},
+{
+"t": 62700.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.670994871,
+"sigma": 0.02
+},
+{
+"t": 62720.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1650.855800104,
+"sigma": 0.02
+},
+{
+"t": 62720.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 163.496672041,
+"sigma": 0.02
+},
+{
+"t": 62720.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 14.980898587,
+"sigma": 0.02
+},
+{
+"t": 62740.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1517.771618009,
+"sigma": 0.02
+},
+{
+"t": 62740.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 164.0780712,
+"sigma": 0.02
+},
+{
+"t": 62740.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 17.640443679,
+"sigma": 0.02
+},
+{
+"t": 62760.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1386.821656942,
+"sigma": 0.02
+},
+{
+"t": 62760.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 164.673943092,
+"sigma": 0.02
+},
+{
+"t": 62760.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 20.721492989,
+"sigma": 0.02
+},
+{
+"t": 62780.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1258.870197431,
+"sigma": 0.02
+},
+{
+"t": 62780.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 165.399767283,
+"sigma": 0.02
+},
+{
+"t": 62780.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 24.248158857,
+"sigma": 0.02
+},
+{
+"t": 62800.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1134.93287197,
+"sigma": 0.02
+},
+{
+"t": 62800.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 166.440931974,
+"sigma": 0.02
+},
+{
+"t": 62800.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 28.443991889,
+"sigma": 0.02
+},
+{
+"t": 62820.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1016.596152416,
+"sigma": 0.02
+},
+{
+"t": 62820.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 167.733483827,
+"sigma": 0.02
+},
+{
+"t": 62820.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 33.478370101,
+"sigma": 0.02
+},
+{
+"t": 62840.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 906.034004146,
+"sigma": 0.02
+},
+{
+"t": 62840.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 169.555916237,
+"sigma": 0.02
+},
+{
+"t": 62840.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 39.56723005,
+"sigma": 0.02
+},
+{
+"t": 62860.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 806.620978952,
+"sigma": 0.02
+},
+{
+"t": 62860.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 172.325081602,
+"sigma": 0.02
+},
+{
+"t": 62860.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 47.093208627,
+"sigma": 0.02
+},
+{
+"t": 62880.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 722.915596494,
+"sigma": 0.02
+},
+{
+"t": 62880.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 177.099563952,
+"sigma": 0.02
+},
+{
+"t": 62880.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 56.208232459,
+"sigma": 0.02
+},
+{
+"t": 62900.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 661.05577972,
+"sigma": 0.02
+},
+{
+"t": 62900.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 187.132750099,
+"sigma": 0.02
+},
+{
+"t": 62900.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 66.836736374,
+"sigma": 0.02
+},
+{
+"t": 62920.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 627.468646271,
+"sigma": 0.02
+},
+{
+"t": 62920.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 216.340308447,
+"sigma": 0.02
+},
+{
+"t": 62920.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 76.871005641,
+"sigma": 0.02
+},
+{
+"t": 62940.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 626.819084738,
+"sigma": 0.02
+},
+{
+"t": 62940.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 281.81974931,
+"sigma": 0.02
+},
+{
+"t": 62940.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 77.150177112,
+"sigma": 0.02
+},
+{
+"t": 62960.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 659.179601508,
+"sigma": 0.02
+},
+{
+"t": 62960.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 312.51723398,
+"sigma": 0.02
+},
+{
+"t": 62960.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 67.248695622,
+"sigma": 0.02
+},
+{
+"t": 62980.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 720.024330618,
+"sigma": 0.02
+},
+{
+"t": 62980.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 322.937340421,
+"sigma": 0.02
+},
+{
+"t": 62980.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 56.63958959,
+"sigma": 0.02
+},
+{
+"t": 63000.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 802.9487336,
+"sigma": 0.02
+},
+{
+"t": 63000.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 327.343290535,
+"sigma": 0.02
+},
+{
+"t": 63000.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 47.47013305,
+"sigma": 0.02
+},
+{
+"t": 63020.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 886.054708646,
+"sigma": 0.02
+},
+{
+"t": 63020.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 330.663612071,
+"sigma": 0.02
+},
+{
+"t": 63020.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 39.859317921,
+"sigma": 0.02
+},
+{
+"t": 63040.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1012.010396777,
+"sigma": 0.02
+},
+{
+"t": 63040.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 332.532794511,
+"sigma": 0.02
+},
+{
+"t": 63040.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 33.72579567,
+"sigma": 0.02
+},
+{
+"t": 63060.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1130.154843305,
+"sigma": 0.02
+},
+{
+"t": 63060.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 333.830957501,
+"sigma": 0.02
+},
+{
+"t": 63060.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 28.677534496,
+"sigma": 0.02
+},
+{
+"t": 63080.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1253.807837684,
+"sigma": 0.02
+},
+{
+"t": 63080.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 334.835255453,
+"sigma": 0.02
+},
+{
+"t": 63080.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 24.445793675,
+"sigma": 0.02
+},
+{
+"t": 63100.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1381.567959701,
+"sigma": 0.02
+},
+{
+"t": 63100.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 335.659152802,
+"sigma": 0.02
+},
+{
+"t": 63100.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 20.890117772,
+"sigma": 0.02
+},
+{
+"t": 63120.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1512.349966651,
+"sigma": 0.02
+},
+{
+"t": 63120.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 336.244706479,
+"sigma": 0.02
+},
+{
+"t": 63120.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 17.818657429,
+"sigma": 0.02
+},
+{
+"t": 63140.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1645.292828051,
+"sigma": 0.02
+},
+{
+"t": 63140.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 336.84302594,
+"sigma": 0.02
+},
+{
+"t": 63140.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 15.166762372,
+"sigma": 0.02
+},
+{
+"t": 63160.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1779.914176584,
+"sigma": 0.02
+},
+{
+"t": 63160.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 337.290297486,
+"sigma": 0.02
+},
+{
+"t": 63160.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 12.77000664,
+"sigma": 0.02
+},
+{
+"t": 63180.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1915.797873257,
+"sigma": 0.02
+},
+{
+"t": 63180.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 337.658634923,
+"sigma": 0.02
+},
+{
+"t": 63180.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.663142697,
+"sigma": 0.02
+},
+{
+"t": 68520.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1931.378019371,
+"sigma": 0.02
+},
+{
+"t": 68520.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 220.02497786,
+"sigma": 0.02
+},
+{
+"t": 68520.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.412419437,
+"sigma": 0.02
+},
+{
+"t": 68540.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1829.356613514,
+"sigma": 0.02
+},
+{
+"t": 68540.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 223.201451108,
+"sigma": 0.02
+},
+{
+"t": 68540.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 11.995084658,
+"sigma": 0.02
+},
+{
+"t": 68560.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1732.853780361,
+"sigma": 0.02
+},
+{
+"t": 68560.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 226.71993344,
+"sigma": 0.02
+},
+{
+"t": 68560.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 13.54926154,
+"sigma": 0.02
+},
+{
+"t": 68580.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1643.100439334,
+"sigma": 0.02
+},
+{
+"t": 68580.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 230.689671393,
+"sigma": 0.02
+},
+{
+"t": 68580.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 15.154473736,
+"sigma": 0.02
+},
+{
+"t": 68600.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1561.103820313,
+"sigma": 0.02
+},
+{
+"t": 68600.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 235.20688581,
+"sigma": 0.02
+},
+{
+"t": 68600.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 16.777057528,
+"sigma": 0.02
+},
+{
+"t": 68620.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1488.318310144,
+"sigma": 0.02
+},
+{
+"t": 68620.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 240.241269257,
+"sigma": 0.02
+},
+{
+"t": 68620.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 18.335390854,
+"sigma": 0.02
+},
+{
+"t": 68640.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1426.281883585,
+"sigma": 0.02
+},
+{
+"t": 68640.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 245.840695905,
+"sigma": 0.02
+},
+{
+"t": 68640.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 19.792678198,
+"sigma": 0.02
+},
+{
+"t": 68660.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1376.183701852,
+"sigma": 0.02
+},
+{
+"t": 68660.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 252.023636793,
+"sigma": 0.02
+},
+{
+"t": 68660.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 21.032684366,
+"sigma": 0.02
+},
+{
+"t": 68680.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1339.624125228,
+"sigma": 0.02
+},
+{
+"t": 68680.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 258.659245571,
+"sigma": 0.02
+},
+{
+"t": 68680.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 22.025405062,
+"sigma": 0.02
+},
+{
+"t": 68700.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1317.623774071,
+"sigma": 0.02
+},
+{
+"t": 68700.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 265.686825372,
+"sigma": 0.02
+},
+{
+"t": 68700.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 22.568736815,
+"sigma": 0.02
+},
+{
+"t": 68720.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1311.117181989,
+"sigma": 0.02
+},
+{
+"t": 68720.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 272.880685396,
+"sigma": 0.02
+},
+{
+"t": 68720.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 22.75475264,
+"sigma": 0.02
+},
+{
+"t": 68740.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1320.080892231,
+"sigma": 0.02
+},
+{
+"t": 68740.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 280.094567333,
+"sigma": 0.02
+},
+{
+"t": 68740.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 22.519398162,
+"sigma": 0.02
+},
+{
+"t": 68760.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1344.317421533,
+"sigma": 0.02
+},
+{
+"t": 68760.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 287.017370475,
+"sigma": 0.02
+},
+{
+"t": 68760.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 21.852994768,
+"sigma": 0.02
+},
+{
+"t": 68780.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1382.978693483,
+"sigma": 0.02
+},
+{
+"t": 68780.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 293.583147593,
+"sigma": 0.02
+},
+{
+"t": 68780.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 20.863511149,
+"sigma": 0.02
+},
+{
+"t": 68800.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1434.922728748,
+"sigma": 0.02
+},
+{
+"t": 68800.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 299.664742357,
+"sigma": 0.02
+},
+{
+"t": 68800.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 19.580565073,
+"sigma": 0.02
+},
+{
+"t": 68820.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1498.744852798,
+"sigma": 0.02
+},
+{
+"t": 68820.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 305.195547943,
+"sigma": 0.02
+},
+{
+"t": 68820.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 18.105503221,
+"sigma": 0.02
+},
+{
+"t": 68840.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1572.881575737,
+"sigma": 0.02
+},
+{
+"t": 68840.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 310.192235316,
+"sigma": 0.02
+},
+{
+"t": 68840.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 16.546400511,
+"sigma": 0.02
+},
+{
+"t": 68860.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1656.011976413,
+"sigma": 0.02
+},
+{
+"t": 68860.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 314.557013973,
+"sigma": 0.02
+},
+{
+"t": 68860.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 14.962716863,
+"sigma": 0.02
+},
+{
+"t": 68880.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1746.777391992,
+"sigma": 0.02
+},
+{
+"t": 68880.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 318.508999922,
+"sigma": 0.02
+},
+{
+"t": 68880.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 13.731797869,
+"sigma": 0.02
+},
+{
+"t": 68900.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1844.011998777,
+"sigma": 0.02
+},
+{
+"t": 68900.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 322.008561711,
+"sigma": 0.02
+},
+{
+"t": 68900.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 11.769250789,
+"sigma": 0.02
+},
+{
+"t": 68920.0,
+"station": "KIRUNA",
+"type": "range",
+"value": 1946.661933692,
+"sigma": 0.02
+},
+{
+"t": 68920.0,
+"station": "KIRUNA",
+"type": "az",
+"value": 325.082850743,
+"sigma": 0.02
+},
+{
+"t": 68920.0,
+"station": "KIRUNA",
+"type": "el",
+"value": 10.241254366,
+"sigma": 0.02
+}
+],
+"predict": [
+90520.0,
+155320.0,
+241720.0
+]
+}
